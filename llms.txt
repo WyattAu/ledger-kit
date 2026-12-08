@@ -1,10 +1,10 @@
 # ledger-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Double-entry ledger for Rust: decimal-money postings, outbox-backed journal, idempotent posting, tamper-evident history. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [ledger-kit](https://docs.rs/ledger-kit): v?, 
+- [ledger-kit](https://docs.rs/ledger-kit): v1.0.2, Double-entry ledger for Rust: decimal-money postings, outbox-backed journal, idempotent posting, tamper-evident history
 
 ## Docs
 
