@@ -58,3 +58,8 @@ undocumented_unsafe_blocks = "deny"
 lto = "fat"
 codegen-units = 1
 strip = true
+
+# uuid v4 needs a randomness source on wasm32-unknown-unknown: the `js`
+# feature is the documented one (WASI uses getrandom natively).
+[target.'cfg(all(target_family = "wasm", target_os = "unknown"))'.dependencies]
+uuid = { version = "1", features = ["js"] }
