@@ -30,7 +30,7 @@ outbox-kit = { version = "0.2", default-features = false, features = [
   "memory",
 ], optional = true }
 serde_json = { version = "1", optional = true }
-tamper-audit = { version = "0.2", default-features = false, features = [
+tamper-audit = { version = "0.3", default-features = false, features = [
   "in-memory",
 ], optional = true }
 thiserror = { version = "2", default-features = false }
