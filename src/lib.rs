@@ -101,6 +101,7 @@ pub mod journal;
 pub mod ledger;
 pub mod memory;
 pub mod posting;
+pub mod rounding;
 
 #[cfg(feature = "outbox")]
 pub mod outbox;
@@ -113,6 +114,7 @@ pub use journal::Journal;
 pub use ledger::{BalancePolicy, Ledger, LedgerBuilder};
 pub use memory::MemoryJournal;
 pub use posting::{amount, Posting, PostingId};
+pub use rounding::div_rounded;
 
 #[cfg(feature = "outbox")]
 pub use outbox::OutboxJournal;
